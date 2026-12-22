@@ -1,0 +1,35 @@
+# Local meeting data and credentials
+.private/
+**/.private/
+sample/
+qa-tls/
+
+# QA, debug, delivery and local toolchain state
+.qa*/
+.debug*/
+.acl-recovery/
+.toolchain/
+delivery/
+native/target/
+bin/
+meeting-assistant-*-requirements.md
+
+# Build outputs and captured media
+*.exe
+*.pdb
+*.d
+*.rlib
+*.rmeta
+*.dll
+*.lib
+*.exp
+*.obj
+*.zip
+*.pfx
+*.cer
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.docx
+*.log

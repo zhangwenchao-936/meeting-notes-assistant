@@ -1,0 +1,9 @@
+[package]
+name = "meeting-capture"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+wasapi = "=0.22.0"
+hound = "3.5"

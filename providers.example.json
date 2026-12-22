@@ -1,0 +1,5 @@
+{
+  "asr": {"base":"http://127.0.0.1:8081/v1","model":"","key":""},
+  "llm": {"base":"http://127.0.0.1:8082/v1","model":"","key":""},
+  "feishuToken":""
+}
